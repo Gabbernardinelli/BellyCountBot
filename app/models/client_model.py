@@ -11,3 +11,4 @@ class Client:
     document_type: Optional[DocumentType] = None
     document_number: Optional[str] = None
     service: Optional[AccountingService] = None
+#oii
