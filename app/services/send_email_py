@@ -1,0 +1,36 @@
+from client_models import Client
+
+#importações
+import smtplib
+from email.message import EmailMessage
+import mimetypes
+
+#Definir os dados de envio
+remetente = '' #??
+destinatario = '' #??
+assunto = 'Clientes em contato'
+mensagem = """
+Olá,
+Um cliente entrou em contato via bot, aqui estão as informações para seguirem com o atendimento personalizado:
+
+#falta umas paradas aqui
+Att,
+"""
+
+senha = '#senha tia da bela, buscar nesse link e logar no email que irá disparar: https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqa3Z2RWVrcDk5VjhBTGlvWVNHeTkxOUhxT2ktd3xBQ3Jtc0trNkNFVFdodFhicnFNMWp1Rmw4ZkN5aVlJUnlJR3NkMWM5NDkzb2MtZFU1eksyOFd0ekl6SlZHMGRtbE52YVhRbjJZd21BTzJqZlk1NU1Xd0FwYmpGQzYyeTNVWm5oclBmRFREa0lsNGJkUEhIYnpUSQ&q=https%3A%2F%2Fmyaccount.google.com%2Fapppasswords&v=foWfdOJ9KKc '
+caminho = #Trazer detalhes
+#Passar informações já recolhidas (Banco de dados e/ou fluxo chatbot)
+
+#Criar o E-mail
+msg = EmailMessage()
+msg['From'] = remetente
+msg['To'] = destinatario
+msg['Subject'] = assunto
+msg.set.content (mensagem)
+
+#Realizar o envio do e-mail
+with smtplib.SMTP_SSL("smtp.gmail.com", 465) as email:
+    email.login(remetente,senha)
+    email.login (msg)
+
+    print ('E-mail enviado com sucesso')
